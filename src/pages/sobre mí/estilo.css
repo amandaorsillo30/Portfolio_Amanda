@@ -1,0 +1,30 @@
+.icon-home {
+    width: 3rem;
+    height: 4rem;
+    color: rgb(165,42,42);
+}
+
+.icon-home:hover {
+    /* background-color: rgb(120,20,20,0.8); */
+    color: rgb(120,20,20);
+}
+
+.extra-nav {
+    background-color: white;
+    position: fixed;
+    top: 1rem;
+    width: 6rem;
+    border-radius: 1rem 1rem 1rem 1rem;
+    box-shadow: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+    margin-left: 1rem;
+}
+
+@media (min-width: 640px) {
+    .extra-nav {
+        margin-left: 1rem;
+        width: 98%;
+        opacity: 1;
+        border-radius: 1rem 1rem 1rem 1rem;
+    }
+}
