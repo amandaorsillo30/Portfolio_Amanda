@@ -29,7 +29,7 @@ export const Trece = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel14.png"
+          src="/Portfolio_Amanda/Photos/Cartel14.png"
           alt=""
           className="
             w-full max-w-sm

@@ -29,7 +29,7 @@ export const Once = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel11.png"
+          src="/Portfolio_Amanda/Photos/Cartel11.png"
           alt=""
           className="
             w-full max-w-sm
@@ -70,7 +70,7 @@ export const Once = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel6.png"
+          src="/Portfolio_Amanda/Photos/Cartel6.png"
           alt=""
           className="
             w-full max-w-sm
@@ -111,7 +111,7 @@ export const Once = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel7.png"
+          src="/Portfolio_Amanda/Photos/Cartel7.png"
           alt=""
           className="
             w-full max-w-sm
@@ -122,7 +122,7 @@ export const Once = () => {
 
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel8.png"
+          src="/Portfolio_Amanda/Photos/Cartel8.png"
           alt=""
           className="
             w-full max-w-sm
@@ -163,7 +163,7 @@ export const Once = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel9.png"
+          src="/Portfolio_Amanda/Photos/Cartel9.png"
           alt=""
           className="
             w-full max-w-sm
@@ -174,7 +174,7 @@ export const Once = () => {
 
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel10.png"
+          src="/Portfolio_Amanda/Photos/Cartel10.png"
           alt=""
           className="
             w-full max-w-sm

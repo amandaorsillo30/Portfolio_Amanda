@@ -1,6 +1,6 @@
 @font-face {
     font-family: trabajos;
-    src: url("../fuente/Oswald-Bold.ttf")
+    src: url("/fuente/Oswald-Bold.ttf")
 }
 
 .proyectos {
@@ -52,7 +52,7 @@
 
 .fondo-inicio {
     background-size: 50% 50%;
-    background-image: url("../imagenes/inicio/captura.png");
+    background-image: url("/imagenes/inicio/captura.png");
     min-height: 100vh;
 }
 

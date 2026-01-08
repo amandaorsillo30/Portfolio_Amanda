@@ -29,7 +29,7 @@ export const Diez = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel3.png"
+          src="/Portfolio_Amanda/Photos/Cartel3.png"
           alt=""
           className="
             w-full max-w-sm
@@ -69,7 +69,7 @@ export const Diez = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel4.png"
+          src="/Portfolio_Amanda/Photos/Cartel4.png"
           alt=""
           className="
             w-full max-w-sm

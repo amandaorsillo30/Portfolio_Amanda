@@ -5,7 +5,7 @@ import { Once } from "./pages/proyectos/siete/once/Once"
 export const AppRouter = () => {
 
   return (
-    <BrowserRouter> 
+    <BrowserRouter basename="/Portfolio_Amanda/"> 
       <Routes>
         <Route path="/" element={ <Home />} />
 //

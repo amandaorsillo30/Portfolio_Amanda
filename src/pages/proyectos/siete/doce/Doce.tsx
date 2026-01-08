@@ -29,7 +29,7 @@ export const Doce = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel12.png"
+          src="/Portfolio_Amanda/Photos/Cartel12.png"
           alt=""
           className="
             w-full max-w-sm
@@ -69,7 +69,7 @@ export const Doce = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel13.png"
+          src="/Portfolio_Amanda/Photos/Cartel13.png"
           alt=""
           className="
             w-full max-w-sm

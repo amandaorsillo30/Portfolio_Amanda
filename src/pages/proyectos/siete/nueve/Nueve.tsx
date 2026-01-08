@@ -30,7 +30,7 @@ export const Nueve = () => {
 {/* Imagen */}
       <div className="flex justify-center">
         <img
-          src="/Photos/Cartel2.png"
+          src="/Portfolio_Amanda/Photos/Cartel2.png"
           alt=""
           className="
             w-full max-w-sm
